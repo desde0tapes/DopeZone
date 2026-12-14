@@ -32,7 +32,11 @@ Doing 1/3 of your required tricks with Dope Drops will give you a x2 Dope Master
 
 These have x4 the value a regular trick so they'll get you faster to the HB reward.
 
+## High Jumps
+
 High jumps are the vanilla "trick jump" that happens when you press jump right after a ground trick.
+
+## Dope Jumps
 
 Dope Jumps on the other side, are those tricks performed withing the same frame after a jump. They happen when you press a trick right after a jump, almost at the same time but still being the jump the first to be pressed — Almost in the same frame period.
 
