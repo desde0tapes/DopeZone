@@ -16,9 +16,9 @@ Perform the required tricks in the active zone to get your HyperBoost Units!
 
 ## Value of tricks:
 
-Regular Tricks = 1 trick
-Boost Tricks = 2 tricks
-High jumps or Dope Jumps = 4 tricks
+Regular Tricks = 1 trick <br>
+Boost Tricks = 2 tricks <br>
+High jumps or Dope Jumps = 4 tricks <br>
 
 ### Streak:
 
