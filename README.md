@@ -8,6 +8,10 @@ Position based Tricking (Gap style) add-on to BRC. Earns HyperBoost units for Hy
 
 DopeZone its a trick counter tied to the position where the "gap" or "zone" starts meant to earn HyperBoost Units. 
 
+Think of it as a Dopeness tracker. It encourages dope-drops, dope-jumps and style!
+
+Just start start Tricking in your favorite place and dont leave it until getting a Hyper Boost reward! Even move around the city while earning Streaks!
+
 If you leave the zone your Dope combo breaks!
 
 Grinding or sliding doesnt mean your Dope combo will be active! You have to be constantly tricking!
